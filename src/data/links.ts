@@ -20,12 +20,12 @@ export const STATUS = 'Reveal early 2027';
 export const WAITLIST_ENDPOINT = 'https://app.kit.com/forms/10245115/subscriptions';
 
 /** Public contact address shown in the footer, e.g. 'hello@monasteriewatches.com'. */
-export const CONTACT_EMAIL = '';
+export const CONTACT_EMAIL = 'monasteriewatchco@gmail.com';
 
 /** Social profiles. Paste the full profile URL; empty ones are not shown. */
 export const SOCIALS: { name: string; href: string }[] = [
-  { name: 'Instagram', href: '' },
-  { name: 'TikTok', href: '' },
+  { name: 'Instagram', href: 'https://www.instagram.com/monasterie.watches/' },
+  { name: 'TikTok', href: 'https://www.tiktok.com/@monasterie.watches' },
   { name: 'YouTube', href: '' },
   { name: 'LinkedIn', href: '' },
 ];

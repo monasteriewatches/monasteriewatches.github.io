@@ -17,6 +17,7 @@ interface Props {
 }
 const { id, label = 'Hear about the reveal first', source = id, class: cls } = Astro.props;
 const live = WAITLIST_ENDPOINT !== '';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // Kit names its email field email_address; Formspree and Buttondown use email.
 const isKit = /kit\.com|convertkit/.test(WAITLIST_ENDPOINT);
 ---
@@ -50,6 +51,7 @@ const isKit = /kit\.com|convertkit/.test(WAITLIST_ENDPOINT);
   <input class="wl-trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
   <input type="hidden" name="source" value={source} />
   <p class="wl-msg" id={`${id}-msg`} role="status" aria-live="polite">One email at the reveal. No spam, ever.</p>
+  <p class="wl-note"><a href={`${base}/privacy/`}>How we handle your email</a></p>
 </form>
 
 <style>
@@ -117,6 +119,18 @@ const isKit = /kit\.com|convertkit/.test(WAITLIST_ENDPOINT);
   .wl[data-state='done'] .wl-msg,
   .wl[data-state='error'] .wl-msg {
     color: var(--text);
+  }
+  .wl-note {
+    margin: var(--space-1) 0 0;
+    font-size: var(--text-small);
+    line-height: var(--leading-small);
+    color: var(--text-muted);
+  }
+  .wl-note a {
+    color: inherit;
+  }
+  .wl[data-state='done'] .wl-note {
+    display: none;
   }
   .wl-msg :global(a) {
     color: inherit;
