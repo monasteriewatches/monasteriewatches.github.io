@@ -96,7 +96,7 @@
     "laps": 56,
     "distanceKm": 305.066,
     "duration": "≈1 h 35 min",
-    "history": "Opened in 2004 on reclaimed marshland, Shanghai brought Formula 1 to mainland China. The layout traces the character 上, the first in the city's name.",
+    "history": "Opened in 2004 on reclaimed marshland, Shanghai brought top-level motorsports to mainland China. The layout traces the character 上, the first in the city's name.",
     "facts": [
       "Turns 1 and 2 form a tightening spiral of almost 270 degrees.",
       "The back straight is about 1.2 km long, one of the longest of the year."
@@ -162,7 +162,7 @@
     "history": "First run in 1929 and part of the championship since 1950, Monaco runs through the streets of Monte Carlo. Qualifying matters more here than almost anywhere.",
     "facts": [
       "It is the only race well short of the usual 305 km distance.",
-      "The Fairmont hairpin is the slowest corner in Formula 1, taken at about 50 km/h."
+      "The Fairmont hairpin is one of the slowest corners in top-level motorsports, taken at about 50 km/h."
     ],
     "calendar": "2027",
     "outline": "tracks/MCO.svg"
@@ -180,7 +180,7 @@
     "laps": 66,
     "distanceKm": 306.826,
     "duration": "≈1 h 35 min",
-    "history": "Opened in 2008 in the hills of the Algarve, Portimão first hosted Formula 1 in 2020 and 2021. It returns to the calendar from 2027.",
+    "history": "Opened in 2008 in the hills of the Algarve, Portimão first hosted a Grand Prix in 2020 and 2021. It returns to the Grand Prix calendar from 2027.",
     "facts": [
       "Its sharp crests and drops earn it the nickname of the rollercoaster.",
       "Lewis Hamilton took his record 92nd win here in 2020."
@@ -204,7 +204,7 @@
     "history": "Silverstone began as a wartime RAF airfield and hosted the first ever World Championship race on 13 May 1950. The runways still shape parts of the lap.",
     "facts": [
       "The Maggotts, Becketts and Chapel sequence is one of the great high-speed sections in racing.",
-      "Most Formula 1 teams have their factories within an hour's drive."
+      "Many of the top motorsports teams have their factories within an hour's drive."
     ],
     "calendar": "2027",
     "outline": "tracks/SIL.svg"
@@ -264,7 +264,7 @@
     "laps": 70,
     "distanceKm": 306.63,
     "duration": "≈1 h 35 min",
-    "history": "The Hungaroring hosted the first Formula 1 race behind the Iron Curtain in 1986. It sits in a valley outside Budapest, so spectators can see much of the lap.",
+    "history": "The Hungaroring hosted the first open-wheel world championship race behind the Iron Curtain in 1986. It sits in a valley outside Budapest, so spectators can see much of the lap.",
     "facts": [
       "Its tight, twisting lap is often called Monaco without the walls.",
       "It has hosted a Grand Prix every year since 1986."
@@ -287,7 +287,7 @@
     "duration": "≈1 h 15 min",
     "history": "Built in a royal park in 1922, Monza is called the Temple of Speed. Only one season since 1950 has not had an Italian Grand Prix here.",
     "facts": [
-      "The fastest average lap in Formula 1 history was set here, over 264 km/h.",
+      "One of the fastest laps in Grand Prix history was set here, averaging over 264 km/h.",
       "The old banked oval still stands, crumbling, in the trees beside the track."
     ],
     "calendar": "2027",
@@ -370,7 +370,7 @@
     "laps": 62,
     "distanceKm": 306.143,
     "duration": "≈1 h 50 min",
-    "history": "In 2008 Marina Bay held Formula 1's first night race, lit by floodlights through the city. It is one of the longest and most demanding races of the year.",
+    "history": "In 2008 Marina Bay held the first night Grand Prix, lit by floodlights through the city. It is one of the longest and most demanding races of the year.",
     "facts": [
       "Drivers can lose around 3 kg of fluid in the heat and humidity.",
       "The race often runs close to the two-hour limit."
@@ -391,7 +391,7 @@
     "laps": 56,
     "distanceKm": 308.405,
     "duration": "≈1 h 35 min",
-    "history": "Circuit of the Americas opened in 2012 as the first track in the United States built for Formula 1. It borrows ideas from famous corners elsewhere.",
+    "history": "Circuit of the Americas opened in 2012 as the first track in the United States purpose-built for Grand Prix racing. It borrows ideas from famous corners elsewhere.",
     "facts": [
       "Turn 1 sits at the top of a steep climb of about 40 m.",
       "The opening esses take after Silverstone's Maggotts and Becketts."
@@ -454,7 +454,7 @@
     "laps": 50,
     "distanceKm": 309.958,
     "duration": "≈1 h 25 min",
-    "history": "Las Vegas returned to Formula 1 in 2023 with a Saturday-night race down the Strip. The city had hosted two races in a Caesars Palace car park in 1981 and 1982.",
+    "history": "Las Vegas returned to the Grand Prix calendar in 2023 with a Saturday-night race down the Strip. The city had hosted two races in a Caesars Palace car park in 1981 and 1982.",
     "facts": [
       "The main straight runs about 1.9 km past the casinos.",
       "Night temperatures in November can fall below 10 °C, making tyres hard to warm."
@@ -475,7 +475,7 @@
     "laps": 57,
     "distanceKm": 308.611,
     "duration": "≈1 h 25 min",
-    "history": "Lusail was built in 2004 for motorcycle racing and first hosted Formula 1 in 2021. The race runs at night under floodlights.",
+    "history": "Lusail was built in 2004 for motorcycle racing and first hosted a car Grand Prix in 2021. The race runs at night under floodlights.",
     "facts": [
       "The lap is mostly fast, flowing corners with only one long straight.",
       "It was the first track in the world floodlit for night motorcycle racing."
@@ -520,7 +520,7 @@
     "history": "The modern Grand Prix circuit opened in 1984 beside the old track in the Eifel hills. It hosted German, European, Luxembourg and Eifel Grands Prix until 2020.",
     "facts": [
       "The original Nordschleife lap is about 20.8 km, and Jackie Stewart called it the Green Hell.",
-      "Formula 1 left the Nordschleife after Niki Lauda's fiery crash there in 1976."
+      "Grand Prix racing left the Nordschleife after Niki Lauda's fiery crash there in 1976."
     ],
     "calendar": "legend",
     "outline": "tracks/NUR.svg"
@@ -541,7 +541,7 @@
     "history": "Le Mans has hosted its 24-hour race since 1923, much of it on public roads closed for the week. It is the oldest active endurance race in the world.",
     "facts": [
       "The record distance is 397 laps, over 5,400 km, set in 2010.",
-      "Formula 1 raced here once, in 1967, on the short Bugatti Circuit."
+      "A Grand Prix was held here once, in 1967, on the short Bugatti Circuit."
     ],
     "calendar": "legend",
     "outline": "tracks/LMS.svg",
@@ -562,7 +562,7 @@
     "duration": "≈1 h 30 min",
     "history": "Imola, named after Enzo Ferrari and his son Dino, hosted the San Marino Grand Prix from 1981 to 2006. The 1994 weekend, when Roland Ratzenberger and Ayrton Senna were killed, changed safety in the sport.",
     "facts": [
-      "It is one of the few anticlockwise tracks in Formula 1.",
+      "It is one of the few anticlockwise tracks on the Grand Prix calendar.",
       "The Tamburello bend, once flat out, became a chicane after 1994."
     ],
     "calendar": "legend",
@@ -581,7 +581,7 @@
     "laps": 72,
     "distanceKm": 306.587,
     "duration": "≈1 h 35 min",
-    "history": "Zandvoort was built in the coastal dunes in 1948, partly on wartime roads. Formula 1 came back in 2021 after a 36-year gap.",
+    "history": "Zandvoort was built in the coastal dunes in 1948, partly on wartime roads. Grand Prix racing came back in 2021 after a 36-year gap.",
     "facts": [
       "The final banked corner leans up to 18 degrees.",
       "Sand blows onto the track from the dunes, so grip changes all weekend."
@@ -606,7 +606,7 @@
     "facts": [
       "The track was paved with about 3.2 million bricks in 1909, hence the Brickyard.",
       "Only six cars started the 2005 race after a tyre dispute.",
-      "Formula 1 used a road course inside the oval from 2000 to 2007."
+      "Grand Prix racing used a road course inside the oval from 2000 to 2007."
     ],
     "calendar": "legend",
     "outline": "tracks/IND.svg"
