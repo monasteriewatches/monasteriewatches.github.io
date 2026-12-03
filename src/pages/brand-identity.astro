@@ -240,10 +240,27 @@ const principles = [
 
     <!-- 7. The founder -->
     <section class="bi-screen bi-founder-section" aria-labelledby="founder">
-      <!-- SLOT: a founder photo goes here when there is one. Drop it in
-           public/images/ and add a <figure class="bi-photo"> before the text. -->
       <div class="wrap bi-founder">
         <div>
+          <figure class="bi-photo bi-founder-photo">
+            <picture>
+              <source
+                type="image/webp"
+                srcset={`${base}/images/founder-480.webp 480w, ${base}/images/founder-800.webp 800w, ${base}/images/founder-1200.webp 1200w`}
+                sizes="(min-width: 900px) 22rem, 80vw"
+              />
+              <img
+                src={`${base}/images/founder-800.jpg`}
+                srcset={`${base}/images/founder-480.jpg 480w, ${base}/images/founder-800.jpg 800w, ${base}/images/founder-1200.jpg 1200w`}
+                sizes="(min-width: 900px) 22rem, 80vw"
+                alt="Matthew Sheets, founder of Monasterie, smiling in a dark green shirt."
+                width="1200"
+                height="1500"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
           <h2 id="founder">The founder</h2>
           <p class="bi-founder-name">Matthew Sheets</p>
           <p class="label muted">Founder and designer</p>
@@ -596,6 +613,11 @@ const principles = [
   .bi-founder {
     display: grid;
     gap: var(--space-6);
+  }
+  .bi-founder-photo {
+    aspect-ratio: 4 / 5;
+    width: min(100%, 22rem);
+    margin-bottom: var(--space-5);
   }
   .bi-founder-name {
     font-family: var(--font-heading);

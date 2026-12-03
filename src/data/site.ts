@@ -2,7 +2,10 @@
  * Facts about Monasterie used in search-engine structured data (schema.org).
  * Only things stated on the site itself go here.
  */
+import { CONTACT_EMAIL, SOCIALS } from './links';
+
 const SITE = 'https://www.monasteriewatches.com/';
+const profiles = SOCIALS.map((s) => s.href).filter(Boolean);
 
 export const organization = {
   '@type': 'Organization',
@@ -19,6 +22,21 @@ export const organization = {
     name: 'Matthew Sheets',
     jobTitle: 'Founder and designer',
   },
+  // Links the brand's social profiles to this site, so search engines and
+  // AI tools treat them as one brand. Filled from src/data/links.ts.
+  ...(profiles.length ? { sameAs: profiles } : {}),
+  // No street address on purpose: the brand has no public premises yet.
+  ...(CONTACT_EMAIL
+    ? {
+        email: CONTACT_EMAIL,
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer support',
+          email: CONTACT_EMAIL,
+          availableLanguage: 'English',
+        },
+      }
+    : {}),
 };
 
 export const website = {

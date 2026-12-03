@@ -1,0 +1,135 @@
+---
+/**
+ * Privacy policy, written plainly. Keep it true to what the site does:
+ * if analytics, cookies, a shop or new sign-up tools are added, update
+ * the matching section and the "Last updated" date in the same change.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TopBar from '../components/TopBar.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { CONTACT_EMAIL } from '../data/links';
+
+const UPDATED = 'December 3, 2026';
+
+const sections = [
+  {
+    id: 'collect',
+    title: 'What we collect',
+    body: [
+      'Only what you choose to give us. If you join the email list, we keep your email address. If you email us, we keep that conversation so we can reply.',
+      'This site has no accounts, no shop, no analytics, no advertising trackers and no cookies of its own.',
+    ],
+  },
+  {
+    id: 'use',
+    title: 'How we use it',
+    body: [
+      'Your email address is used to tell you about Monasterie: the Lights Out reveal and, if you stay on the list, news about future watches. We will never sell, rent or trade it, and we will never hand it to another company to market to you.',
+    ],
+  },
+  {
+    id: 'services',
+    title: 'Services we rely on',
+    body: [
+      'The email list is run by Kit (kit.com). When you sign up, your address goes straight to Kit, which stores it and sends our emails. Kit handles your data under its own privacy policy.',
+      'The site is hosted on GitHub Pages. Like any web host, GitHub may record basic technical details of each visit, such as your IP address, for security and to keep the service running. We don’t see or use those records.',
+      'Links to Instagram and TikTok take you to those platforms, which have their own privacy policies.',
+    ],
+  },
+  {
+    id: 'choices',
+    title: 'Your choices',
+    body: [
+      'Every email we send has an unsubscribe link, and one click takes you off the list. You can also ask us to show you, correct or delete what we hold about you, and we will do it.',
+    ],
+  },
+  {
+    id: 'keep',
+    title: 'How long we keep it',
+    body: [
+      'We keep your email address while you’re on the list. If you unsubscribe or ask us to delete it, we remove it. Emails you send us are kept only as long as we need them to help you.',
+    ],
+  },
+  {
+    id: 'changes',
+    title: 'Changes',
+    body: [
+      'When the site changes, for example when preorders open, this page will be updated first, and the date at the top will change with it.',
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Privacy | Monasterie Watch Company"
+  description="What Monasterie collects (only the email you give us), how it's used, the services involved, and how to unsubscribe or have it deleted."
+  ground="parchment"
+>
+  <TopBar />
+  <main id="main" class="care">
+    <div class="wrap care-inner">
+      <header class="care-head">
+        <h1>Privacy</h1>
+        <p class="care-lead">
+          The short version: we only keep the email address you give us, we use it to write to you
+          about our watches, and we never sell it.
+        </p>
+        <p class="small muted">Last updated {UPDATED}</p>
+      </header>
+
+      <div class="care-body">
+        {sections.map((s) => (
+          <section id={s.id} aria-labelledby={`${s.id}-h`}>
+            <h2 id={`${s.id}-h`}>{s.title}</h2>
+            {s.body.map((p) => <p>{p}</p>)}
+          </section>
+        ))}
+
+        <section id="contact" aria-labelledby="contact-h">
+          <h2 id="contact-h">Contact</h2>
+          <p>
+            Monasterie Watch Company is run by its founder, Matthew Sheets. For anything about
+            your data, write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  .care-inner {
+    display: grid;
+    gap: var(--space-7);
+    padding-block: var(--space-9) var(--space-9);
+    max-width: calc(46rem + 2 * var(--grid-margin));
+  }
+  .care-head h1 {
+    margin: 0 0 var(--space-4);
+  }
+  .care-lead {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-h4);
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+  .care-body {
+    display: grid;
+    gap: var(--space-7);
+  }
+  .care-body section {
+    padding-top: var(--space-5);
+    border-top: var(--border-width) solid color-mix(in srgb, var(--color-plum) 14%, transparent);
+  }
+  .care-body h2 {
+    font-size: var(--text-h3);
+    margin: 0 0 var(--space-3);
+  }
+  .care-body p {
+    max-width: 65ch;
+  }
+  .care-body p:last-child {
+    margin-bottom: 0;
+  }
+</style>
