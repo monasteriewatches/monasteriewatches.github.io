@@ -6,6 +6,7 @@ import Waitlist from '../components/Waitlist.astro';
 // Trackside type (Brand Kit): Righteous for headlines, Saira for text
 import '@fontsource/righteous/latin-400.css';
 import '@fontsource-variable/saira/wght.css';
+import '@fontsource/saira-condensed/latin-700.css';
 import { STATUS } from '../data/links';
 import tracks from '../data/tracks.json';
 
@@ -33,7 +34,7 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
           height="512"
         />
         <div>
-          <p class="ts-label">Trackside Series · Model 01</p>
+          <p class="ts-label">TS-01 · 2027 spec</p>
           <h2 id="ts-intro-title">Lights Out</h2>
         </div>
       </div>
@@ -725,6 +726,7 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
   }
   .ts-intro-head .ts-label {
     margin-bottom: var(--space-2);
+    color: var(--ts-glacier);
   }
   .ts-intro h2 {
     margin: 0;
@@ -942,6 +944,9 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
   #ts-code {
     font-size: 1.125rem;
   }
+  #ts-tag {
+    color: var(--ts-glacier);
+  }
   .ts-country {
     margin: var(--space-1) 0 var(--space-4);
     font-size: var(--text-small);
@@ -989,7 +994,8 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
   }
   .ts-stats dd {
     margin: var(--space-1) 0 0;
-    font-family: var(--ts-font-display);
+    font-family: var(--ts-font-num);
+    font-weight: 700;
     font-size: var(--text-h4);
     color: var(--ts-signal);
   }
@@ -1089,6 +1095,8 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
   }
   .ts-pos {
     width: 1.5rem;
+    font-family: var(--ts-font-num);
+    font-weight: 700;
   }
 
   /* ---- Credit line ---------------------------------------------------------- */
@@ -1303,13 +1311,12 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
     align-content: start;
   }
   .td-hl-num {
-    font-family: var(--ts-font-display);
+    font-family: var(--ts-font-num);
+    font-weight: 700;
     font-size: var(--text-h2);
     line-height: 1;
     text-transform: uppercase;
     color: var(--ts-signal);
-    -webkit-text-stroke: var(--ts-display-stroke) currentColor;
-    paint-order: stroke fill;
   }
   .td-hl-label {
     font-size: var(--text-small);
