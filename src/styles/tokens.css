@@ -138,12 +138,13 @@
 /* ---- Trackside Series ------------------------------------------------------
    The series' own palette and type (Brand Kit, Trackside chapter). Used only
    on Trackside pages: put data-ground="tarmac" on the page's main element.
-   Core three never change; the supporting five are for screens and print.
+   Core four never change; the supporting five are for screens and print.
    No red anywhere in Trackside. White (lume) is never used for text.       */
 :root {
   --ts-tarmac: #2e3135;     /* core: the ground                          */
   --ts-signal: #f2c230;     /* core: headlines, buttons, highlights      */
   --ts-lume: #ffffff;       /* core: lume only, never text               */
+  --ts-glacier: #8fd3e8;    /* core: links, labels, rules, ~10%          */
   --ts-pit-wall: #1b1d20;   /* deepest ground                            */
   --ts-sidepod: #43484e;    /* raised surfaces, borders; never text      */
   --ts-telemetry: #b4b9bf;  /* reading text on dark (6.6:1 on tarmac)    */
@@ -152,6 +153,7 @@
 
   --ts-font-display: 'Righteous', system-ui, sans-serif; /* capitals only */
   --ts-font-text: 'Saira Variable', 'Saira', system-ui, sans-serif;
+  --ts-font-num: 'Saira Condensed', 'Saira Variable', system-ui, sans-serif; /* 700: numbers, codes */
   --ts-display-stroke: 0.04em; /* sets Righteous at the logos' weight    */
   --ts-code-tracking: 0.18em;
 }

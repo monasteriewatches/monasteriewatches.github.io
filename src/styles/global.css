@@ -288,6 +288,10 @@ td,
   -webkit-text-stroke: var(--ts-display-stroke) currentColor;
   paint-order: stroke fill;
 }
+/* Glacier (#8fd3e8, 7.9:1 on tarmac): links and text buttons, ~10% of the page */
+[data-ground='tarmac'] :is(a:not(.btn), .btn-text):not(:is([data-ground='parchment'], [data-ground='plum']) *) {
+  color: var(--ts-glacier);
+}
 [data-ground='tarmac'] ::selection {
   background: var(--ts-signal);
   color: var(--ts-pit-wall);
