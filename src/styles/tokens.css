@@ -144,7 +144,7 @@
   --ts-tarmac: #2e3135;     /* core: the ground                          */
   --ts-signal: #f2c230;     /* core: headlines, buttons, highlights      */
   --ts-lume: #ffffff;       /* core: lume only, never text               */
-  --ts-glacier: #8fd3e8;    /* core: links, secondary highlights, ~5%    */
+  --ts-glacier: #8fd3e8;    /* core: links, labels, rules, ~10%          */
   --ts-pit-wall: #1b1d20;   /* deepest ground                            */
   --ts-sidepod: #43484e;    /* raised surfaces, borders; never text      */
   --ts-telemetry: #b4b9bf;  /* reading text on dark (6.6:1 on tarmac)    */
