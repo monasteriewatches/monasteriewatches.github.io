@@ -26,17 +26,17 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
     <!-- Desktop: a column left of the globe. Tablets and phones: above it. -->
     <div class="ts-intro">
       <div class="ts-intro-head">
-        <img
-          class="ts-intro-logo"
-          src={`${base}/trackside/lights-out-seal-icon.svg`}
-          alt="Lights Out seal"
-          width="512"
-          height="512"
-        />
-        <div>
-          <p class="ts-label">TS-01 · 2028 spec</p>
-          <h2 id="ts-intro-title">Lights Out</h2>
-        </div>
+        <p class="ts-label">TS-01 · 2028 spec</p>
+        <h2 id="ts-intro-title">
+          <img
+            class="ts-intro-logo"
+            src={`${base}/trackside/lights-out-logo-full.svg`}
+            alt="Lights Out"
+            width="810"
+            height="401"
+            fetchpriority="high"
+          />
+        </h2>
       </div>
       <p class="ts-intro-prompt">Spin the globe. Find your circuit.</p>
       <p class="ts-hint" id="ts-keys">
@@ -159,7 +159,7 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
       <div class="td-chapters">
         <article class="td-chapter" aria-labelledby="td-dial">
           <h3 id="td-dial">The dial</h3>
-          <p>Tarmac grey and sandblasted, like a track surface seen up close. The hour markers are solid blocks of lume with no metal around them, so the whole marker glows after dark. Every printed line is signal yellow.</p>
+          <p>Tarmac grey and sandblasted, like a track surface seen up close. The hour markers are solid blocks of lume with no metal around them, so the whole marker glows after dark. The minute track is printed in glacier blue, and every other line in signal yellow.</p>
           <p>There's one more window on the dial. It stays covered until the reveal.</p>
         </article>
         <article class="td-chapter" aria-labelledby="td-case">
@@ -604,8 +604,8 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
 
 <style>
   /* ==========================================================================
-     Trackside page. Everything reads the tarmac ground (tokens.css): Signal
-     Yellow for headlines, buttons and highlights, Telemetry for reading text,
+     Trackside page. Everything reads the tarmac ground (tokens.css): Glacier
+     for headlines, labels and links, Signal Yellow for buttons and highlights, Telemetry for reading text,
      Sidepod for rules and raised surfaces, Pit Wall for the deepest grounds.
      One section rhythm: each section opens with a label or h2 on the same
      .wrap edge, 96px above and below, a Sidepod rule between sections.
@@ -713,25 +713,21 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
     }
   }
   .ts-intro-head {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: var(--space-4);
-    align-items: center;
     margin-bottom: var(--space-6);
   }
-  .ts-intro-logo {
-    width: clamp(5rem, 3.5rem + 4vw, 7rem);
-    height: auto;
-    aspect-ratio: 1;
-  }
   .ts-intro-head .ts-label {
-    margin-bottom: var(--space-2);
-    color: var(--ts-glacier);
+    margin-bottom: var(--space-3);
   }
   .ts-intro h2 {
     margin: 0;
-    font-size: clamp(2.75rem, 2.2rem + 1.8vw, 3.75rem);
-    line-height: 0.95;
+    -webkit-text-stroke: 0;
+  }
+  /* the full Lights Out lockup is the page title; the file is the logo, never retyped */
+  .ts-intro-logo {
+    display: block;
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
   }
   .ts-intro p {
     max-width: 34ch;
@@ -743,7 +739,7 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
     line-height: var(--leading-h4);
     text-transform: uppercase;
     letter-spacing: 0.02em;
-    color: var(--ts-signal);
+    color: var(--ts-glacier);
   }
   .ts-hint {
     margin: 0;

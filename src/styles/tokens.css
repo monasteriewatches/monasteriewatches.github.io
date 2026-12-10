@@ -142,9 +142,9 @@
    No red anywhere in Trackside. White (lume) is never used for text.       */
 :root {
   --ts-tarmac: #2e3135;     /* core: the ground                          */
-  --ts-signal: #f2c230;     /* core: headlines, buttons, highlights      */
+  --ts-signal: #f2c230;     /* core: buttons, highlights, logo OUT and 9 */
   --ts-lume: #ffffff;       /* core: lume only, never text               */
-  --ts-glacier: #8fd3e8;    /* core: links, labels, rules, ~10%          */
+  --ts-glacier: #8fd3e8;    /* core accent: headlines, links, labels     */
   --ts-pit-wall: #1b1d20;   /* deepest ground                            */
   --ts-sidepod: #43484e;    /* raised surfaces, borders; never text      */
   --ts-telemetry: #b4b9bf;  /* reading text on dark (6.6:1 on tarmac)    */
@@ -162,7 +162,7 @@
   --bg: var(--ts-tarmac);
   --text: var(--ts-telemetry);
   --text-muted: var(--ts-telemetry);
-  --heading: var(--ts-signal);
+  --heading: var(--ts-glacier); /* Glacier leads, Signal Yellow supports (70:30) */
   --rule: var(--ts-sidepod);
   --focus: var(--ts-signal);
   --btn-bg: var(--ts-signal);
