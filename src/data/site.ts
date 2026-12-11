@@ -11,7 +11,8 @@ export const organization = {
   '@type': 'Organization',
   '@id': `${SITE}#organization`,
   name: 'Monasterie Watch Company',
-  alternateName: 'Monasterie',
+  // Other names people search for, so they all point to this brand.
+  alternateName: ['Monasterie', 'Monasterie Watch Co.', 'Monasterie Watches'],
   url: SITE,
   logo: `${SITE}brand/icon-512.png`,
   slogan: 'Conversatio Morum',
@@ -43,6 +44,8 @@ export const website = {
   '@type': 'WebSite',
   '@id': `${SITE}#website`,
   name: 'Monasterie Watch Company',
+  // Google can show one of these as the site name in results.
+  alternateName: ['Monasterie', 'Monasterie Watch Co.', 'Monasteriewatches'],
   url: SITE,
   publisher: { '@id': `${SITE}#organization` },
 };

@@ -9,19 +9,43 @@ import '@fontsource-variable/saira/wght.css';
 import '@fontsource/saira-condensed/latin-700.css';
 import { STATUS } from '../data/links';
 import tracks from '../data/tracks.json';
+import { organization, SITE_URL } from '../data/site';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const sorted = [...tracks].sort((a, b) => a.position - b.position);
 ---
 
 <BaseLayout
-  title="Trackside Series: the Lights Out circuits | Monasterie"
-  description="Spin the globe and explore the thirty circuits of Lights Out, from Sakhir to Hockenheim, with lap length, laps and history for each."
+  title="Lights Out Motorsport GMT Watch | Monasterie Trackside"
+  description="Lights Out is Monasterie's first watch: a 38 mm automatic GMT motorsport watch. Spin the globe and explore its 30 circuits. Revealed early 2027."
+  jsonLd={{
+    '@context': 'https://schema.org',
+    '@graph': [
+      organization,
+      {
+        '@type': 'WebPage',
+        '@id': `${SITE_URL}trackside/#page`,
+        url: `${SITE_URL}trackside/`,
+        name: 'Lights Out Motorsport GMT Watch | Monasterie Trackside',
+        description:
+          'Lights Out, the first watch in the Monasterie Trackside Series: a 38 mm automatic GMT motorsport watch with a second time zone.',
+        isPartOf: { '@id': `${SITE_URL}#website` },
+        publisher: { '@id': organization['@id'] },
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+            { '@type': 'ListItem', position: 2, name: 'Lights Out', item: `${SITE_URL}trackside/` },
+          ],
+        },
+      },
+    ],
+  }}
 >
   <TopBar />
   <main id="main" data-ground="tarmac" class="tsp">
   <section class="ts" aria-labelledby="ts-intro-title">
-    <h1 class="visually-hidden">Trackside Series: Lights Out and its 30 circuits</h1>
+    <h1 class="visually-hidden">Lights Out, a motorsport GMT watch by Monasterie, and its 30 circuits</h1>
 
     <!-- Desktop: a column left of the globe. Tablets and phones: above it. -->
     <div class="ts-intro">
@@ -219,6 +243,7 @@ const sorted = [...tracks].sort((a, b) => a.position - b.position);
 
 <script>
   import tracks from '../data/tracks.json';
+import { organization, SITE_URL } from '../data/site';
 
   type Track = (typeof tracks)[number];
   const $ = (id: string) => document.getElementById(id)!;
